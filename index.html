@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets | Matakwan Joseph</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">MJ</a>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="about.html" class="nav-link">À propos</a></li>
+                    <li><a href="projects.html" class="nav-link active">Projets</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button id="theme-toggle" class="theme-btn" aria-label="Changer le thème">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="hamburger">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Projects Hero -->
+    <section id="projects-hero" class="section-hero">
+        <div class="container">
+            <div class="text-center">
+                <h1 class="hero-title">Mes Projets</h1>
+                <p class="hero-subtitle">Découvrez mes réalisations techniques et mes projets en développement</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section">
+        <div class="container">
+            <!-- Project Filters -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">Tous les projets</button>
+                <button class="filter-btn" data-filter="web">Développement Web</button>
+                <button class="filter-btn" data-filter="ai">Intelligence Artificielle</button>
+                <button class="filter-btn" data-filter="python">Python</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" id="medicine-comparator" data-category="ai python">
+                    <div class="project-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3 class="project-title">Comparateur de Médicaments (IA)</h3>
+                    <p class="project-description">
+                        Application Python utilisant des algorithmes d'intelligence artificielle pour comparer 
+                        les composants actifs de médicaments et identifier les équivalents thérapeutiques. 
+                        L'application analyse les bases de données pharmaceutiques et fournit des recommandations 
+                        basées sur la similarité des molécules.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Pandas</span>
+                        <span class="tag">Scikit-learn</span>
+                    </div>
+                    <div class="project-features">
+                        <h4>Fonctionnalités :</h4>
+                        <ul>
+                            <li>Analyse comparative des composants</li>
+                            <li>Recommandations d'équivalents</li>
+                            <li>Interface en ligne de commande</li>
+                            <li>Export des résultats en CSV</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/username/medicine-comparator" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> Code source
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-file-pdf"></i> Documentation
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" id="portfolio-project" data-category="web">
+                    <div class="project-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="project-title">Portfolio Web Responsive</h3>
+                    <p class="project-description">
+                        Site portfolio personnel développé avec HTML, CSS et JavaScript vanilla. 
+                        Design moderne avec mode sombre/clair, animations fluides et interface 
+                        utilisateur intuitive. Totalement responsive et optimisé pour tous les appareils.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Responsive Design</span>
+                    </div>
+                    <div class="project-features">
+                        <h4>Fonctionnalités :</h4>
+                        <ul>
+                            <li>Mode sombre/clair</li>
+                            <li>Design responsive</li>
+                            <li>Animations CSS</li>
+                            <li>Navigation fluide</li>
+                            <li>Formulaire de contact</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> Code source
+                        </a>
+                        <a href="index.html" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Voir le site
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" id="recommendation-system" data-category="ai python">
+                    <div class="project-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="project-title">Système de Recommandation Éducatif</h3>
+                    <p class="project-description">
+                        Algorithme de filtrage collaboratif pour recommander des ressources éducatives 
+                        basées sur les préférences des utilisateurs. Le système utilise des techniques 
+                        de machine learning pour analyser les comportements et suggérer du contenu pertinent.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Collaborative Filtering</span>
+                        <span class="tag">NumPy</span>
+                    </div>
+                    <div class="project-features">
+                        <h4>Fonctionnalités :</h4>
+                        <ul>
+                            <li>Algorithmes de recommandation</li>
+                            <li>Interface web simple</li>
+                            <li>Base de données SQLite</li>
+                            <li>Évaluation des performances</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> Code source
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-chart-line"></i> Résultats
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3 class="project-title">Site Web pour Cabinet Médical</h3>
+                    <p class="project-description">
+                        Site web développé pour un cabinet médical avec prise de rendez-vous en ligne, 
+                        présentation des services et blog santé. Interface administrative pour la gestion 
+                        des rendez-vous et du contenu.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">PHP</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Bootstrap</span>
+                    </div>
+                    <div class="project-features">
+                        <h4>Fonctionnalités :</h4>
+                        <ul>
+                            <li>Prise de rendez-vous en ligne</li>
+                            <li>Espace patient</li>
+                            <li>Blog santé</li>
+                            <li>Interface d'administration</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> Code source
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-category="python">
+                    <div class="project-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3 class="project-title">Analyse de Données Médicales</h3>
+                    <p class="project-description">
+                        Script Python pour l'analyse et la visualisation de données médicales. 
+                        Extraction d'informations pertinentes, génération de rapports statistiques 
+                        et création de visualisations pour aider à la prise de décision clinique.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Pandas</span>
+                        <span class="tag">Matplotlib</span>
+                        <span class="tag">Data Analysis</span>
+                    </div>
+                    <div class="project-features">
+                        <h4>Fonctionnalités :</h4>
+                        <ul>
+                            <li>Nettoyage des données</li>
+                            <li>Analyse statistique</li>
+                            <li>Visualisations interactives</li>
+                            <li>Génération de rapports PDF</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> Code source
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-chart-pie"></i> Exemples de visualisations
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="project-title">Boutique en Ligne (Projet Académique)</h3>
+                    <p class="project-description">
+                        Plateforme e-commerce développée dans le cadre d'un projet académique. 
+                        Gestion des produits, panier d'achat, système de paiement simulé et 
+                        interface d'administration complète.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">PHP</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">eCommerce</span>
+                    </div>
+                    <div class="project-features">
+                        <h4>Fonctionnalités :</h4>
+                        <ul>
+                            <li>Catalogue de produits</li>
+                            <li>Panier d'achat</li>
+                            <li>Interface utilisateur</li>
+                            <li>Tableau de bord admin</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> Code source
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-file-alt"></i> Rapport du projet
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section bg-light">
+        <div class="container text-center">
+            <h2 class="section-title">Vous avez un projet en tête ?</h2>
+            <p class="section-subtitle">Je serais ravi de collaborer avec vous sur votre prochain projet</p>
+            <a href="contact.html" class="btn btn-primary">Discuter d'un projet</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Matakwan Joseph</a>
+                    <p>Étudiant en Ingénierie des Systèmes Numériques<br>
+                    Université Inter-États Congo–Cameroun</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Réseaux sociaux</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Matakwan Joseph – Tous droits réservés</p>
+                <p class="footer-note">Développé avec <i class="fas fa-heart"></i> et du code</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Projects filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const filterValue = this.getAttribute('data-filter');
+                    filterProjects(filterValue);
+                });
+            });
+            
+            function filterProjects(category) {
+                const projects = document.querySelectorAll('.project-card');
+                
+                projects.forEach(project => {
+                    const projectCategories = project.getAttribute('data-category').split(' ');
+                    
+                    if (category === 'all' || projectCategories.includes(category)) {
+                        project.style.display = 'block';
+                        // Add animation
+                        project.style.animation = 'fadeIn 0.5s ease forwards';
+                    } else {
+                        project.style.display = 'none';
+                    }
+                });
+                
+                // Update active filter button
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('active');
+                    if (btn.getAttribute('data-filter') === category) {
+                        btn.classList.add('active');
+                    }
+                });
+            }
+            
+            // Add CSS for fadeIn animation
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes fadeIn {
+                    from { opacity: 0; transform: translateY(20px); }
+                    to { opacity: 1; transform: translateY(0); }
+                }
+                
+                .project-filters {
+                    display: flex;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                    gap: 1rem;
+                    margin-bottom: 3rem;
+                }
+                
+                .filter-btn {
+                    padding: 0.6rem 1.5rem;
+                    background-color: var(--secondary);
+                    border: none;
+                    border-radius: 30px;
+                    cursor: pointer;
+                    font-weight: 500;
+                    transition: var(--transition);
+                }
+                
+                .filter-btn:hover,
+                .filter-btn.active {
+                    background-color: var(--primary);
+                    color: white;
+                }
+                
+                .projects-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+                    gap: 2rem;
+                }
+                
+                .project-features {
+                    margin: 1.5rem 0;
+                }
+                
+                .project-features h4 {
+                    margin-bottom: 0.8rem;
+                    font-size: 1.1rem;
+                }
+                
+                .project-features ul {
+                    list-style-type: none;
+                    padding-left: 0;
+                }
+                
+                .project-features li {
+                    margin-bottom: 0.5rem;
+                    padding-left: 1.5rem;
+                    position: relative;
+                }
+                
+                .project-features li:before {
+                    content: '✓';
+                    position: absolute;
+                    left: 0;
+                    color: var(--primary);
+                    font-weight: bold;
+                }
+                
+                .project-links {
+                    display: flex;
+                    gap: 1rem;
+                    margin-top: 1.5rem;
+                }
+            `;
+            document.head.appendChild(style);
+        });
+    </script>
+</body>
+</html>
